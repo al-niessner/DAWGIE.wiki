@@ -2,9 +2,11 @@
 
 It is an application that spans (or selects from) classical Information Systems Software. It is in part System Software because it manages what jobs to run and where to run them. It is in part Application Software because the extensions provided by users define the specific work to be done in the jobs it runs. The specific work to be done can be specific to a certain task like finding exoplanets via a specific technique. The specific work can also be more general like detecting a change in a travel request then updating subsequent required paperwork and sending notifications to those that need to know. The work itself is defined by the person(s) using DAWGIE and can be either vertical or horizontal or somewhere in between.
 
-When developing DAWGIE, it was meant to be a software agent that had awareness of its environment and react to it. It has met this goal.
+When developing DAWGIE, it was meant to be a software agent that had awareness of its environment and react to it in order to always have a current best estimate. It has met this goal.
 
 DAWGIE's environment consists of three independent spaces: Software version, data version and target. The environment has a fourth space that is dependent on the independent spaces software and data versions: Time as measured by a run ID and not the wall clock.
+
+When DAWGIE detects, through events and not polling, a change in any of its independent spaces, DAWGIE will determine what elements are affected by the change and begin to orchestrate jobs to propagate the changes throughout to maintain 
 
 # Nomenclature
 
