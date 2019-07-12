@@ -6,10 +6,11 @@ When developing DAWGIE, it was meant to be a software agent that had awareness o
 
 DAWGIE's environment consists of three independent spaces: Software version, data version and target. The environment has a fourth space that is dependent on the independent spaces software and data versions: Time as measured by a run ID and not the wall clock.
 
-When DAWGIE detects, through events and not polling, a change in any of its independent spaces, DAWGIE will determine what elements are affected by the change and begin to orchestrate jobs to propagate the changes throughout to maintain 
+When DAWGIE detects, through events and not polling, a change in any of its independent spaces, DAWGIE will determine what elements are affected by the change and begin to orchestrate jobs to propagate the changes throughout to maintain the current best estimate. Rather than execute all jobs possible, DAWGIE is able to determine the minimum amount of work that is required to transition from the current state to the current best estimate from detected changes. While this matters little if the work takes minuscule effort to accomplish, it matters when the work to be done is significant.
 
 # Nomenclature
 
+current best estimate
 data version
 software version
 target
