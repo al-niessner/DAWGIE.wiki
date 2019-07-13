@@ -10,10 +10,10 @@ When DAWGIE detects, through events and not polling, a change in any of its inde
 
 # Nomenclature
 
-current best estimate
-data version
-software version
-target
+* current best estimate
+* data version
+* software version
+* target
 
 # Awareness
 ## Software Version
