@@ -11,10 +11,13 @@ When DAWGIE detects, through events and not polling, a change in any of its inde
 # Nomenclature
 
 * current best estimate  
-    The lingo used during DAWGIEs development was that computational elements input and output state vectors. Output state vectors represent the state of the computational element with all of it is inputs. Input state vectors are simply output state vectors from other computational elements. Therefore, the current best estimate is the complete set of output state vectors based on the most recent (or best) information.
-* data version
-* software version
-* target
+    The lingo used during DAWGIEs development was that computational elements (models) input and output would be state vectors. Output state vectors represent the state (estimate) of the computational element (model) with all of it is inputs. Input state vectors are simply output state vectors from other computational elements. Therefore, the current best estimate is the complete set of output state vectors based on the most recent (or best) information.
+* data version  
+    Data versioning is an automatic process. All data known by DAWGIE must follow a specific structure and have a unique name. The required structure starts with dawgie.StateVector which contains a set of dawgie.Value. One of the few shackles that DAWGIE imposes is that dawgie.Value can be pickled as in `pickle.dump()`. The pickling process is what defines the data version. If pickle object with the same name is known, then it considered the same version otherwise not.
+* software version  
+    Unlike data versioning, software versioning is a manual process. Some discussion took place at the beginning of the development to automatically version or manual. The choice was manual with the option to become automatic later. [Semantic Versioning](https://semver.org/) is used throughout DAWGIE to signal significant changes in software.
+* target  
+    Simple strings that are user/application defined.
 
 # Awareness
 ## Software Version
