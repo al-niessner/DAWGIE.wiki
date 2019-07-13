@@ -10,7 +10,8 @@ When DAWGIE detects, through events and not polling, a change in any of its inde
 
 # Nomenclature
 
-* current best estimate
+* current best estimate  
+    The lingo used during DAWGIEs development was that computational elements input and output state vectors. Output state vectors represent the state of the computational element with all of it is inputs. Input state vectors are simply output state vectors from other computational elements. Therefore, the current best estimate is the complete set of output state vectors based on the most recent (or best) information.
 * data version
 * software version
 * target
