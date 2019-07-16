@@ -1,8 +1,8 @@
 # Introduction
 
-It is an application that spans (or selects from) classical Information Systems Software. It is in part System Software because it manages what jobs to run and where to run them. It is in part Application Software because the extensions provided by users define the specific work to be done in the jobs it runs. The specific work to be done can be specific to a certain task like finding exoplanets via a specific technique. The specific work can also be more general like detecting a change in a travel request then updating subsequent required paperwork and sending notifications to those that need to know. The work itself is defined by the person(s) using DAWGIE and can be either vertical or horizontal or somewhere in between.
+DAWGIE is an application that spans (or selects from) all of the classical Information Systems Software categories because DAWGIE requires user defined work to be meaningful. It is in part System Software because it manages what jobs to run and where to run them. It is in part Application Software because the extensions provided by users define the work to be done in the jobs it runs. The user defined work can be specific to a certain domain like finding exoplanets via a specific technique. The user defined work can also be more general like detecting a change in a travel request then updating subsequent required paperwork and sending notifications to those that need to know. The user defined work can be either vertical or horizontal or somewhere in between. Therefore, DAWGIE is a horizontal and/or vertical system software application.
 
-When developing DAWGIE, it was meant to be a software agent that had awareness of its environment and react to it in order to always have a current best estimate. It has met this goal.
+When starting the development of DAWGIE, the goal was for DAWGIE to be an autonomous software agent (bot, automata) that has awareness of its environment and react to it in order to always have a current best estimate. It meets this goal.
 
 DAWGIE's environment consists of three independent spaces: Software version, data version and target. The environment has a fourth space that is dependent on the independent spaces software and data versions: Time as measured by a run ID and not the wall clock.
 
@@ -20,6 +20,11 @@ When DAWGIE detects, through events and not polling, a change in any of its inde
     Simple strings that are user/application defined.
 
 # Awareness
-## Software Version
+
+Awareness is this context is DAWGIE's ability to automatically identify changes in its environment that directly influences it, generate events to signal these changes, react to the events and thus changes.
+
+To be aware, DAWGIE requires the user to use composition, factories, inheritance, and other [patterns](https://en.wikipedia.org/wiki/Design_Patterns) as a mechanism to communicate the minimum information to DAWGIE for it (DAWGIE) to walk the user's software and extract essentially an [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) representing computational information and data flow. The AST is the environment for 2 of the three independent axis. The third independent axis, target, is user defined and can be changed at any time. The environment is complete after the single dependent axis of time, in the form of run IDs not wall clock, is added.
+
 ## Data Version
-## Time
+## Software Version
+## Target
