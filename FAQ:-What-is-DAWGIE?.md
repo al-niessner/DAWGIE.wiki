@@ -23,7 +23,7 @@ When DAWGIE detects, through events and not polling, a change in any of its inde
 
 Awareness is this context is DAWGIE's ability to automatically identify changes in its environment that directly influences it, generate events to signal these changes, react to the events and thus changes.
 
-To be aware, DAWGIE requires the user to use composition, factories, inheritance, and other [patterns](https://en.wikipedia.org/wiki/Design_Patterns) as a mechanism to communicate the minimum information to DAWGIE for it (DAWGIE) to walk the user's software and extract essentially an [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) representing computational information and data flow. The AST is the environment for 2 of the three independent axis. The third independent axis, target, is user defined and can be changed at any time. The environment is complete after the single dependent axis of time, in the form of run IDs not wall clock, is added.
+To be aware, DAWGIE requires the user to use composition, factories, inheritance, and other [patterns](https://en.wikipedia.org/wiki/Design_Patterns) as a mechanism to communicate the minimum information to DAWGIE for it (DAWGIE) to walk the user's software and extract essentially an [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) (AST) representing computational information and data flow. The AST is the environment for 2 of the three independent axis. The third independent axis, target, is user defined and can be changed at any time. The environment is complete after the single dependent axis of time, in the form of run IDs not wall clock, is added.
 
 ## Data Version
 ## Software Version
