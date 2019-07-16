@@ -6,3 +6,6 @@ Time invariant. Same input, same output independent of when it was run (wall clo
 
 # Data -- dawgie.Value implementations
 Can be pickled as in pickle.dump().
+
+# SCM
+git
